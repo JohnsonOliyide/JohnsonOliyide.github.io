@@ -86,18 +86,6 @@
     "pdf": null
   },
   {
-    "id": "energy-financial-inclusion",
-    "category": "academic",
-    "year": 2024,
-    "title": "Energy efficiency, financial inclusion, and socio-economic outcomes: Evidence across advanced, emerging, and developing countries",
-    "coauthors": "O. J. Oyewole, M. A. S. Al-Faryan, and O. B. Adekoya",
-    "venue": "Energy, 289, 130062",
-    "url": "https://doi.org/10.1016/j.energy.2023.130062",
-    "abstract": "This study analyzes the effects of financial inclusion and energy efficiency on socio-economic performance across advanced, emerging, and developing economies. We view financial inclusion from the lens of access to and usage of financial services, while energy intensity represents energy efficiency. The panel quantile regression model is employed to capture the nonlinear impacts of financial inclusion and energy efficiency across the conditional distributions of the socio-economic indicators. We find that financial inclusion broadly improves the socio-economic markers, except employment in developing economies. Comparatively, the effect of access to financial services is stronger than the effect of the usage of financial services. On the other hand, the impact of energy efficiency is quite heterogeneous across the country groups and the socio-economic indicators, being sensitive to the level of economic development of the countries. Overall, energy efficiency has the strongest influence in advanced economies, but a moderate influence in the emerging and developing economies. Our results provide imperative policy reflections for the policymakers in the underlying countries, particularly on properly channeling financial resources and enhancing energy efficiency to benefit the various components of their economies.",
-    "abstract_source": "https://researchportal.hw.ac.uk/en/publications/energy-efficiency-financial-inclusion-and-socio-economic-outcomes/",
-    "pdf": null
-  },
-  {
     "id": "china-technological-spillovers",
     "category": "academic",
     "year": 2023,
@@ -107,6 +95,18 @@
     "url": "https://doi.org/10.1016/j.enpol.2023.113740",
     "abstract": "Given the rising technological progress and infrastructural developments among the Belt and Road Initiative (BRI) countries and the global move towards a reduction in the use of fossil fuels to mitigate climate change, this study aims to examine the role of technological innovation in the countries' energy efficiency to. We discover that energy intensity is increased by endogenous technological innovation in the BRI countries, especially at the middle and higher quantiles. We then remove China from the panel in order to check if the country's high technological advancement and energy efficiency might have an outlying influence on the relationship. Except for a relative decline in the significant estimates across the quantiles, the direction of effect largely remains. Finally, China's technological innovation has a reducing spillover effect on the energy intensity of the BRI countries. These findings indicate that, while endogenous technological innovations are detrimental to the energy efficiency of the BRI countries, China's technologies are energy efficient for the other BRI countries, and should be adopted or absorbed to reduce dependence on fossil fuels.",
     "abstract_source": "https://ideas.repec.org/a/eee/enepol/v182y2023ics0301421523003257.html",
+    "pdf": null
+  },
+  {
+    "id": "sustainable-investments",
+    "category": "academic",
+    "year": 2023,
+    "title": "Are sustainable investments interdependent? The international evidence",
+    "coauthors": "N. Mirza, M. A. Naeem, T. T. H. Nguyen, and N. Arfaoui",
+    "venue": "Economic Modelling, 119, 106120",
+    "url": "https://doi.org/10.1016/j.econmod.2022.106120",
+    "abstract": "The rising concerns about climate change and environmental degradation have urged various stakeholder to focus on sustainable investments that are facing a drag from the Covid-19 pandemic. Since environmental and Covid-19 challenges are global, it is critical to assess the interlinkages of sustainable investments. In this research, we employ the dependence, centrality, and dynamic network approach to examine the interdependence and its determinants across multiple countries between January 2009 and March 2021. The findings indicate France as the lead risk transmitter while Japan and Taiwan show risk reception among international markets. We observe an increase in dependence during economic turmoil notably in Covid-19 episode. The centrality network revealed the prominent significance of sustainable investments in the European countries that can be attributed to their exceptional efforts to combat the climate change. Finally, our results suggest that the volatility in gold prices is the key driver of interdependence of sustainable investments.",
+    "abstract_source": "https://pubmed.ncbi.nlm.nih.gov/36447794/",
     "pdf": null
   },
   {
@@ -140,7 +140,8 @@
     "title": "Tracking the Neutral Stars at Higher Frequency",
     "coauthors": "",
     "abstract": "Policymakers often track two unobserved “stars” to judge economic conditions: the natural rate of interest, r*, and the natural unemployment rate, u*. Most model-based estimates of these measures, however, are available only at quarterly frequency, partly because they use real GDP as the measure of economic activity. Relying on both theoretical and practical considerations, this paper motivates the use of unemployment as an alternative measure and uses that insights to construct monthly estimates of both stars by adapting the Lubik and Matthes (2015a) framework. The monthly r* estimate moves largely with the quarterly measure which makes it very important for more timely monetary policy decisions. The estimate of u*, on the other hand, offers a higher frequency benchmark for assessing slack in the labor market. I use these estimates in two applications. First, I revisit Taylor rule implied rates using monthly measures of both stars. Second, I study monetary policy transmission in a proxy-SVAR that allows r* to respond to monetary policy shocks. Comparing the monthly model with the same data aggregated to quarterly frequency shows that temporal aggregation can also change the estimated transmission of monetary policy shocks.",
-    "pdf": null
+    "pdf": null,
+    "pdf_url": "https://drive.google.com/file/d/1Vqe-5dSKzOylVFOuHF-43MLk4mfo6yJr/view?usp=drivesdk"
   },
   {
     "id": "neutral-rate-monetary-policy",
