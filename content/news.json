@@ -1,0 +1,62 @@
+[
+  {
+    "id": "fred-stars",
+    "date": "December 2026",
+    "date_iso": "2026-12",
+    "title": "KC Fed natural rate estimates are available on FRED",
+    "text": "The monthly estimates of the natural rate of interest (r*) and natural unemployment rate (u*) that I developed with Andrew Glover are now available on FRED.",
+    "links": [
+      {
+        "label": "Natural rate of interest (r*)",
+        "url": "https://fred.stlouisfed.org/release?rid=30"
+      },
+      {
+        "label": "Natural unemployment rate (u*)",
+        "url": "https://fred.stlouisfed.org/release?rid=31"
+      }
+    ]
+  },
+  {
+    "id": "tracking-stars-paper",
+    "date": "December 2026",
+    "date_iso": "2026-12",
+    "title": "Working paper: Tracking the Neutral Stars at Higher Frequency",
+    "text": "My working paper develops monthly estimates of r* and u* and uses them to study Taylor rule implied interest rates and the transmission of monetary policy shocks.",
+    "links": [
+      {
+        "label": "Read the working paper",
+        "url": "https://drive.google.com/file/d/1Vqe-5dSKzOylVFOuHF-43MLk4mfo6yJr/view?usp=drivesdk"
+      }
+    ]
+  },
+  {
+    "id": "jointshocks",
+    "date": "December 2026",
+    "date_iso": "2026-12",
+    "title": "JointShocks R package and tutorial",
+    "text": "JointShocks, an R package developed with Thomas Wiesen, provides tools for joint and generalized impulse responses, variance decompositions, and spillover analysis. The tutorial includes worked examples using bank volatility data.",
+    "links": [
+      {
+        "label": "GitHub repository",
+        "url": "https://github.com/JohnsonOliyide/JointShocks"
+      },
+      {
+        "label": "Tutorial",
+        "url": "https://johnsonoliyide.github.io/JointShocks/"
+      }
+    ]
+  },
+  {
+    "id": "reuters-stars",
+    "date": "August 2026",
+    "date_iso": "2026-08",
+    "title": "Reuters coverage of the KC Fed natural rate estimates",
+    "text": "Reuters Open Interest highlights the KC Fed estimate of the natural unemployment rate in its commentary, “Unemployment rate remains Fed’s labor market lodestar.”",
+    "links": [
+      {
+        "label": "Read the Reuters commentary",
+        "url": "https://www.reuters.com/commentary/reuters-open-interest/unemployment-rate-remains-feds-labor-market-lodestar-2026-08-10/"
+      }
+    ]
+  }
+]

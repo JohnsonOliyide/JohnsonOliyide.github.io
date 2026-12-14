@@ -8,6 +8,7 @@ import shutil
 
 ROOT = Path(__file__).resolve().parent.parent
 PAPERS = json.loads((ROOT / 'content/research.json').read_text())
+NEWS = json.loads((ROOT / 'content/news.json').read_text())
 TOOLS = json.loads((ROOT / 'content/macro-lab.json').read_text())
 CSS_VERSION = hashlib.sha256((ROOT / 'assets/site.css').read_bytes()).hexdigest()[:10]
 JS_VERSION = hashlib.sha256((ROOT / 'assets/site.js').read_bytes()).hexdigest()[:10]
@@ -20,7 +21,8 @@ SOCIAL = [
 ]
 NAV = [('About', ''), ('Pre-PhD Research', 'research'), ('CV', 'cv'),
        ('Macro Lab', 'macro-lab'),
-       ('JointShocks Tutorial', 'https://johnsonoliyide.github.io/JointShocks/')]
+       ('JointShocks Tutorial', 'https://johnsonoliyide.github.io/JointShocks/'),
+       ('News', 'news')]
 
 def external(label, url, css=''):
     return f'<a class="{css}" href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">{escape(label)}</a>'
@@ -112,6 +114,16 @@ write('cv', 'CV', cv, 'Education and research experience of Johnson Ayobami Oliy
 lab = f'''<main id="main" class="page"><h1>Macro Lab</h1><p class="page-intro">Three interactive dashboards for exploring U.S. labor markets and monetary policy. The dashboards use publicly available data.</p>{''.join(tool(item) for item in TOOLS)}</main>'''
 write('macro-lab', 'Macro Lab', lab, 'Three interactive dashboards for U.S. labor markets, payroll employment, and monetary policy.')
 
+
+news_entries = ''.join(
+    f'<article class="tool news-item" id="{escape(item["id"], quote=True)}">'
+    f'<p class="eyebrow"><time datetime="{escape(item["date_iso"], quote=True)}">{escape(item["date"])}</time></p>'
+    f'<h2>{escape(item["title"])}</h2><p>{escape(item["text"])}</p>'
+    + '<div class="paper-actions">' + ''.join(external(link['label'], link['url']) for link in item['links']) + '</div></article>'
+    for item in NEWS)
+write('news', 'News', '<main id="main" class="page"><h1>News</h1><p class="page-intro">Updates on my research, data, and software.</p>' + news_entries + '</main>',
+      'News from Johnson Oliyide: research papers, data on FRED, JointShocks, and media coverage.')
+
 for old, target in [('contact', '../'), ('resume', '../cv/'), ('home', '../'), ('about', '../'), ('r-packages', 'https://johnsonoliyide.github.io/JointShocks/')]:
     path = ROOT / old
     path.mkdir(exist_ok=True)
@@ -120,11 +132,11 @@ for old, target in [('contact', '../'), ('resume', '../cv/'), ('home', '../'), (
 (ROOT / '404.html').write_text(page('Page not found', '', '<main id="main" class="page"><h1>Page not found</h1><p><a href="/">Return to the homepage.</a></p></main>', 'Page not found.'))
 preview = ROOT / 'dist'
 preview.mkdir(exist_ok=True)
-for name in ['index.html', '404.html', '.nojekyll', 'assets', 'papers', 'research', 'cv', 'macro-lab', 'contact', 'resume', 'home', 'about', 'r-packages']:
+for name in ['index.html', '404.html', '.nojekyll', 'assets', 'papers', 'research', 'cv', 'macro-lab', 'news', 'contact', 'resume', 'home', 'about', 'r-packages']:
     source = ROOT / name
     target = preview / name
     if source.is_dir():
         shutil.copytree(source, target, dirs_exist_ok=True)
     else:
         shutil.copy2(source, target)
-print(f'Built four pages and migrated {len(PAPERS)} research entries.')
+print(f'Built five pages and migrated {len(PAPERS)} research entries.')
