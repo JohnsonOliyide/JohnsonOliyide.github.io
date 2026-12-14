@@ -1,8 +1,8 @@
 [
   {
     "id": "fred-stars",
-    "date": "December 2026",
-    "date_iso": "2026-12",
+    "date": "December 14, 2026",
+    "date_iso": "2026-12-14",
     "title": "KC Fed natural rate estimates are available on FRED",
     "text": "The monthly estimates of the natural rate of interest (r*) and natural unemployment rate (u*) that I developed with Andrew Glover are now available on FRED.",
     "links": [
@@ -18,8 +18,8 @@
   },
   {
     "id": "tracking-stars-paper",
-    "date": "December 2026",
-    "date_iso": "2026-12",
+    "date": "November 15, 2026",
+    "date_iso": "2026-11-15",
     "title": "Working paper: Tracking the Neutral Stars at Higher Frequency",
     "text": "My working paper develops monthly estimates of r* and u* and uses them to study Taylor rule implied interest rates and the transmission of monetary policy shocks.",
     "links": [
@@ -31,8 +31,8 @@
   },
   {
     "id": "jointshocks",
-    "date": "December 2026",
-    "date_iso": "2026-12",
+    "date": "November 12, 2026",
+    "date_iso": "2026-11-12",
     "title": "JointShocks R package and tutorial",
     "text": "JointShocks, an R package developed with Thomas Wiesen, provides tools for joint and generalized impulse responses, variance decompositions, and spillover analysis. The tutorial includes worked examples using bank volatility data.",
     "links": [
@@ -48,8 +48,8 @@
   },
   {
     "id": "reuters-stars",
-    "date": "August 2026",
-    "date_iso": "2026-08",
+    "date": "August 10, 2026",
+    "date_iso": "2026-08-10",
     "title": "Reuters coverage of the KC Fed natural rate estimates",
     "text": "Reuters Open Interest highlights the KC Fed estimate of the natural unemployment rate in its commentary, “Unemployment rate remains Fed’s labor market lodestar.”",
     "links": [
