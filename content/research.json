@@ -141,7 +141,17 @@
     "coauthors": "",
     "abstract": "Policymakers often track two unobserved “stars” to judge economic conditions: the natural rate of interest, r*, and the natural unemployment rate, u*. Most model-based estimates of these measures, however, are available only at quarterly frequency, partly because they use real GDP as the measure of economic activity. Relying on both theoretical and practical considerations, this paper motivates the use of unemployment as an alternative measure and uses that insights to construct monthly estimates of both stars by adapting the Lubik and Matthes (2015a) framework. The monthly r* estimate moves largely with the quarterly measure which makes it very important for more timely monetary policy decisions. The estimate of u*, on the other hand, offers a higher frequency benchmark for assessing slack in the labor market. I use these estimates in two applications. First, I revisit Taylor rule implied rates using monthly measures of both stars. Second, I study monetary policy transmission in a proxy-SVAR that allows r* to respond to monetary policy shocks. Comparing the monthly model with the same data aggregated to quarterly frequency shows that temporal aggregation can also change the estimated transmission of monetary policy shocks.",
     "pdf": null,
-    "pdf_url": "https://drive.google.com/file/d/1Vqe-5dSKzOylVFOuHF-43MLk4mfo6yJr/view?usp=drivesdk"
+    "pdf_url": "https://drive.google.com/file/d/1Vqe-5dSKzOylVFOuHF-43MLk4mfo6yJr/view?usp=drivesdk",
+    "extras": [
+      {
+        "label": "FRED: Natural rate of interest (r*)",
+        "url": "https://fred.stlouisfed.org/release?rid=30"
+      },
+      {
+        "label": "FRED: Natural unemployment rate (u*)",
+        "url": "https://fred.stlouisfed.org/release?rid=31"
+      }
+    ]
   },
   {
     "id": "neutral-rate-monetary-policy",
