@@ -3,60 +3,64 @@
     "id": "fred-stars",
     "date": "December 14, 2026",
     "date_iso": "2026-12-14",
-    "title": "KC Fed natural rate estimates are available on FRED",
+    "title": "Natural rate estimates now on FRED",
     "text": "The monthly estimates of the natural rate of interest (r*) and natural unemployment rate (u*) that I developed with Andrew Glover are now available on FRED.",
     "links": [
       {
-        "label": "Natural rate of interest (r*)",
+        "label": "View r* on FRED",
         "url": "https://fred.stlouisfed.org/release?rid=30"
       },
       {
-        "label": "Natural unemployment rate (u*)",
+        "label": "View u* on FRED",
         "url": "https://fred.stlouisfed.org/release?rid=31"
       }
-    ]
+    ],
+    "category": "Data"
   },
   {
     "id": "tracking-stars-paper",
     "date": "November 15, 2026",
     "date_iso": "2026-11-15",
-    "title": "Working paper: Tracking the Neutral Stars at Higher Frequency",
+    "title": "Tracking the Neutral Stars at Higher Frequency",
     "text": "My working paper develops monthly estimates of r* and u* and uses them to study Taylor rule implied interest rates and the transmission of monetary policy shocks.",
     "links": [
       {
-        "label": "Read the working paper",
+        "label": "Read paper",
         "url": "https://drive.google.com/file/d/1Vqe-5dSKzOylVFOuHF-43MLk4mfo6yJr/view?usp=drivesdk"
       }
-    ]
+    ],
+    "category": "Working paper"
   },
   {
     "id": "jointshocks",
     "date": "November 12, 2026",
     "date_iso": "2026-11-12",
-    "title": "JointShocks R package and tutorial",
+    "title": "JointShocks: R package and tutorial",
     "text": "JointShocks, an R package developed with Thomas Wiesen, provides tools for joint and generalized impulse responses, variance decompositions, and spillover analysis. The tutorial includes worked examples using bank volatility data.",
     "links": [
       {
-        "label": "GitHub repository",
+        "label": "View on GitHub",
         "url": "https://github.com/JohnsonOliyide/JointShocks"
       },
       {
-        "label": "Tutorial",
+        "label": "Explore tutorial",
         "url": "https://johnsonoliyide.github.io/JointShocks/"
       }
-    ]
+    ],
+    "category": "Software"
   },
   {
     "id": "reuters-stars",
     "date": "August 10, 2026",
     "date_iso": "2026-08-10",
-    "title": "Reuters coverage of the KC Fed natural rate estimates",
+    "title": "KC Fed natural rate estimates in Reuters",
     "text": "Reuters Open Interest highlights the KC Fed estimate of the natural unemployment rate in its commentary, “Unemployment rate remains Fed’s labor market lodestar.”",
     "links": [
       {
-        "label": "Read the Reuters commentary",
+        "label": "Read Reuters",
         "url": "https://www.reuters.com/commentary/reuters-open-interest/unemployment-rate-remains-feds-labor-market-lodestar-2026-08-10/"
       }
-    ]
+    ],
+    "category": "Media"
   }
 ]

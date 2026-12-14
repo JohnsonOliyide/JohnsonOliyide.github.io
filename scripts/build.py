@@ -33,6 +33,7 @@ def page(title, slug, content, description):
         f'<a href="{path if path.startswith("https://") else base + (path + "/" if path else "")}"'
         + (' aria-current="page"' if path == slug else '')
         + f'>{label}</a>' for label, path in NAV)
+    news_style = ('<link rel="stylesheet" href="../assets/news.css?v=' + hashlib.sha256((ROOT / 'assets/news.css').read_bytes()).hexdigest()[:10] + '">' if slug == 'news' else '')
     socials = ''.join(external(label, url) for label, url in SOCIAL)
     return f'''<!doctype html>
 <html lang="en">
@@ -43,7 +44,7 @@ def page(title, slug, content, description):
 <meta name="description" content="{escape(description, quote=True)}">
 <link rel="icon" href="{base}assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{base}assets/site.css?v={CSS_VERSION}">
-<script defer src="{base}assets/site.js?v={JS_VERSION}"></script>
+<script defer src="{base}assets/site.js?v={JS_VERSION}"></script>{news_style}
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -115,13 +116,20 @@ lab = f'''<main id="main" class="page"><h1>Macro Lab</h1><p class="page-intro">T
 write('macro-lab', 'Macro Lab', lab, 'Three interactive dashboards for U.S. labor markets, payroll employment, and monetary policy.')
 
 
-news_entries = ''.join(
-    f'<article class="tool news-item" id="{escape(item["id"], quote=True)}">'
-    f'<p class="eyebrow"><time datetime="{escape(item["date_iso"], quote=True)}">{escape(item["date"])}</time></p>'
-    f'<h2>{escape(item["title"])}</h2><p>{escape(item["text"])}</p>'
-    + '<div class="paper-actions">' + ''.join(external(link['label'], link['url']) for link in item['links']) + '</div></article>'
-    for item in NEWS)
-write('news', 'News', '<main id="main" class="page"><h1>News</h1><p class="page-intro">Updates on my research, data, and software.</p>' + news_entries + '</main>',
+
+def news_item(item, featured=False):
+    badge = '<span class="news-latest">Latest update</span>' if featured else ''
+    links = ''.join(external(link['label'], link['url'], 'news-button') for link in item['links'])
+    return f'''<li class="news-entry{' is-featured' if featured else ''}">
+<article aria-labelledby="heading-{escape(item['id'], quote=True)}">
+<div class="news-date"><time datetime="{escape(item['date_iso'], quote=True)}">{escape(item['date'])}</time></div>
+<div class="news-content"><div class="news-meta"><span class="news-category">{escape(item['category'])}</span>{badge}</div>
+<h2 id="heading-{escape(item['id'], quote=True)}">{escape(item['title'])}</h2>
+<p>{escape(item['text'])}</p><div class="news-links">{links}</div></div></article></li>'''
+
+ordered_news = sorted(NEWS, key=lambda item: item['date_iso'], reverse=True)
+news_entries = ''.join(news_item(item, featured=(index == 0)) for index, item in enumerate(ordered_news))
+write('news', 'News', '<main id="main" class="page news-page"><header class="news-intro"><h1>News</h1><p>Updates on my research, data, and software.</p></header><ol class="news-timeline" role="list">' + news_entries + '</ol></main>',
       'News from Johnson Oliyide: research papers, data on FRED, JointShocks, and media coverage.')
 
 for old, target in [('contact', '../'), ('resume', '../cv/'), ('home', '../'), ('about', '../'), ('r-packages', 'https://johnsonoliyide.github.io/JointShocks/')]:
