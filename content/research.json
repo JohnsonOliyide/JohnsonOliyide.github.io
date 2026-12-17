@@ -157,9 +157,9 @@
     "id": "neutral-rate-monetary-policy",
     "category": "wip",
     "year": 2026,
-    "title": "The Neutral Rate Depends on Monetary Policy",
+    "title": "How should interest rates be set when the neutral rate responds to monetary policy?",
     "coauthors": "Andrew Glover",
-    "abstract": null,
+    "abstract": "The neutral rate of interest, r*, is typically treated as an invariant reference point for short-term interest rates set by monetary policy. We provide evidence that commonly used measures of r* respond significantly and persistently to monetary policy shocks. Based on this evidence, we create a new estimate of the policy-invariant neutral rate, r̃. For most measures, the policy-invariant neutral rate moves much less than r* over time. Monetary policy rules that respond to inflation and also attempt to track the neutral rate are effectively more sensitive to inflation than intended: their initial response to inflation causes a change in the neutral rate that elicits an additional response in the same direction.",
     "pdf": null
   },
   {
@@ -168,7 +168,7 @@
     "year": 2026,
     "title": "Urban Influence of United States Largest Metro Areas on US Counties",
     "coauthors": "T. Wiesen, T. Gabe, R. Afatsao, and O. B. Adekoya",
-    "abstract": null,
+    "abstract": "The objective of this paper is to examine the econometric connectedness of US counties relative to the country’s largest metropolitan areas. The motivating background of this study is an interest in measuring the urban influence of US counties for the purposes of comparing the economic performance of regions across the urban-to-rural spectrum and examining the effects of “rurality” on economic indicators of interest (e.g., employment growth, housing prices).\n\nTo measure urban influence, we utilize the concept of econometric connectedness which is commonly used to measure market integration in finance and macroeconomics. Using Bureau of Labor Statistics monthly employment figures for all counties from 1990 to 2025, separate vector autoregressive (VAR) models are estimated, which include New York, Los Angeles, Chicago, a county of interest, the US overall, and the state where the county of interest is located (the last two variables serve as controls in the VAR). Employment figures serve as a proxy for a region’s overall economic activity since GDP for each county is measured at a lower frequency and for a shorter time period. We then use joint conditioning sets and the novel joint forecast error variance decomposition to extract the percent of the forecast error variance of a US county’s economic activity explained by the shocks of the metropolitan areas included in the model. This measure of econometric connectedness essentially quantifies how influential the metropolitan areas are in explaining the economic activity of US counties, and it generates a continuous urban influence score between zero and 100% for each county. A second version of the analysis measures urban influence relative to the nine largest US metropolitan areas, which adds Dallas, Houston, Washington DC, Philadelphia, Miami, and Atlanta.\n\nThe econometric connectedness results show a wide variation in the urban influence of US counties ranging from places with urban influence scores of close to zero to counties with scores of over 50%. The paper’s main policy implication is that it provides a new measure of urban influence to complement existing indicators such as the urban influence codes of the US Department of Agriculture (USDA), which places US counties in one of nine discrete categories based on their population size and proximity to an urban area. Unlike the USDA urban influence codes, our measure of econometric connectedness has a continuous scale, and it is based on the economic integration of US counties to metropolitan areas.",
     "pdf": null
   }
 ]
