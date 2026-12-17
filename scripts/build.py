@@ -82,7 +82,7 @@ def paper(item):
 {authors}
 {venue}
 <div class="paper-actions"><button class="abstract-toggle" type="button" data-abstract aria-expanded="false" aria-controls="abstract-{item['id']}" hidden>Abstract <span data-sign aria-hidden="true">+</span><span class="sr-only"> for {escape(item['title'])}</span></button>{links}</div>
-<div class="paper-abstract" id="abstract-{item['id']}" role="region" aria-label="Abstract: {title_attr}"><p>{'</p><p>'.join(escape(paragraph) for paragraph in (item.get('abstract') or 'Coming soon.').split('\n\n'))}</p></div>
+<div class="paper-abstract" id="abstract-{item['id']}" role="region" aria-label="Abstract: {title_attr}"><p>{'</p><p>'.join(escape(paragraph) for paragraph in (item.get('abstract') or 'Coming soon.').split(chr(10) + chr(10)))}</p></div>
 {pdf_panel}
 {('<p class="paper-extras">' + ' · '.join(extras) + '</p>') if extras else ''}
 {('<p class="paper-extras">Media Coverage: ' + ' · '.join(media) + '</p>') if media else ''}
